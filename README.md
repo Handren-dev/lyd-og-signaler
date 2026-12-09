@@ -26,3 +26,4 @@ Dette lager lydfilene `filnavn.wav`, `sangen.wav`, `fade_ut.wav` og `forenklet.w
 
 `konkurranse.py` leser lyden fra en fil som heter `kode.pickle`. Denne filen er en del av konkurransematerialet og er ikke med i repoet.
 
+Dette er første prsjekt
